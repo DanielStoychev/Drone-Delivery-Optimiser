@@ -40,16 +40,6 @@ Built for a university assignment (COM648 - Computability & Optimisation) achiev
 - ✅ **Error Handling** - Robust validation and user-friendly messages
 - ✅ **PEP 8 Compliant** - Professional Python code standards
 
-## 🎬 Demo
-
-### Shortest Path Visualization
-![Shortest Path](docs/images/shortest-path-demo.png)
-*Finding optimal route from Zone A to Zone Z through waypoints*
-
-### TSP Solution
-![TSP Solution](docs/images/tsp-demo.png)
-*Complete tour visiting all 26 zones with Christofides algorithm*
-
 ## 🚀 Installation
 
 ### Prerequisites
